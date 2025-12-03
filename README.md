@@ -34,21 +34,6 @@ log-analyzer/
 
 ---
 
-# 🔥 Job Description Mapping
-
-| JD Requirement | Implemented Feature |
-|----------------|---------------------|
-| Functional validation of memory features | Command sequence validator |
-| Data analytics tools for test + field data | Log parsing, dataframe analytics |
-| Identify patterns, root causes | Error clustering + root-cause scoring |
-| Validate NAND command sequences | Cmd order validator + illegal sequence detection |
-| Debug feature-level issues | Anomaly detection + error hotspots |
-| Python automation | Full analysis pipeline in Python |
-| Improve validation methodology | Custom rule engine + reporting |
-| Instrumentation for firmware debug | Error severity tagging + signature extraction |
-
----
-
 # 📄 Sample Log Format (Firmware-Style)
 
 ```
