@@ -1,0 +1,2 @@
+=== COMMAND SEQUENCE VIOLATIONS ===
+Row 3 Block 220 → READ after ERASE - invalid
